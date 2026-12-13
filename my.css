@@ -230,11 +230,6 @@ p {
   margin: 18px 6px 24px;
   text-align: center;
 }
-.award-figure a {
-  display: block;
-  cursor: zoom-in;
-  font-size: 14px;
-}
 .award-figure img {
   display: block;
   width: 100%;
