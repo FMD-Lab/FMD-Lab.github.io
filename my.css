@@ -318,24 +318,11 @@ div#top { box-sizing: border-box; }
   margin: 18px auto 25px;
 }
 .cjc-figure picture { display: block; }
-.cjc-figure .cjc-links {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  margin-top: 12px;
-  row-gap: 6px;
-}
-.cjc-figure .cjc-links a {
-  padding: 0 12px;
-  line-height: 1.25;
-  cursor: pointer;
-}
-.cjc-links a + a { border-left: 1px solid #cad4db; }
 @media (max-width: 640px) {
   .cjc-figure { max-width: 420px; }
-  .cjc-figure .cjc-links a { padding: 0 7px; font-size: 13px; }
 }
-@media (max-width: 346px) {
-  .cjc-links a + a { border-left: none; }
+
+#content #localized-states + p {
+  margin-left: 0.5em;
+  text-indent: 0;
 }
